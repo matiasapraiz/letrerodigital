@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /firma.html
+Sitemap: https://letrerodigital.cl/sitemap.xml
